@@ -1,32 +1,25 @@
-kettle-cookbook
-===============
-Kettle-Cookbook is an auto-documentation tool for Kettle, a.k.a. 
-Pentaho Data Integration (http://kettle.pentaho.com/).
-It generates human readable documentation in HTML format for 
-collections of Kettle .ktr / .kjb files. 
+hop-kettle-cookbook
+hop-kettle-cookbook é uma ferramenta de auto-documentação para o Apache Hop (http://hop.apache.org/).
+Ela gera documentação legível em formato HTML para coleções de pipelines (.hpl) e workflows (.hwf) do Apache Hop.
 
-Kettle-cookbook is open source (LGPL), and is available from 
-google code: http://code.google.com/p/kettle-cookbook/
+🌟 Origem e Evolução
+Este projeto é um fork do kettle-cookbook original, uma ferramenta de auto-documentação muito útil para o Kettle (Pentaho Data Integration), criada por Roland Bouman.
+Inspirado pela utilidade da ferramenta original, este repositório foi evoluído e adaptado para suportar o ecossistema moderno do Apache Hop. O objetivo é fornecer a mesma capacidade de geração de documentação valiosa para desenvolvedores que agora utilizam Hop.
+O projeto original (licença LGPL) estava hospedado em: http://code.google.com/p/kettle-cookbook/
 
-Kettle-cookbook is itself built as a Kettle solution. 
-To use kettle-cookbook, you have to run the pdi/document-folder.kjb kettle
-job located in the pdi directory. The job accepts 3 parameters:
+🚀 Como Usar
+Seguindo o espírito do original, o hop-kettle-cookbook é construído como uma solução do próprio Apache Hop.
+Para usá-lo, você deve executar o workflow principal do Hop (por exemplo, hop/document-folder.hwf - Nota: ajuste este caminho para o seu workflow). Este workflow aceita 3 parâmetros:
+INPUT_DIR: O diretório contendo os arquivos .hpl / .hwf que você deseja documentar.
+OUTPUT_DIR: O diretório onde a documentação HTML gerada será armazenada.
+SAXON: O caminho para o arquivo .jar do Saxon usado para processar o XSLT (se necessário).
+Isso também pode processar projetos baseados em repositórios (como Git), desde que os metadados do Hop estejam acessíveis no sistema de arquivos.
+Você pode executar o workflow principal pela Hop GUI (a IDE do Apache Hop) ou executá-lo pela linha de comando usando a ferramenta hop-run.sh (ou hop-run.bat).
+(Instruções mais detalhadas sobre a execução via linha de comando serão adicionadas aqui...)
 
-INPUT_DIR: the directory containing the .ktr/.kjb files
-OUTPUT_DIR: the directory where the generated documentation will be stored.
-SAXON: the path to the location of the saxon jar used to process the xslt
-
-This can also process repository based ETLs. It requires that the repository
-be filesystem based. If you have an Enterprise repository you can export it
-the import it into a local filesystem based repository.
-
-You can run the pdi/document-folder.kjb from the kettle IDE spoon, or run
-it from the command line using the kitchen tool. For more detailed
-instructions, see the wiki pages on the google code project:
-
-http://code.google.com/p/kettle-cookbook/wiki/CookBookInstructions
-
+🎓 Créditos do Autor Original (kettle-cookbook)
+Todo o crédito pelo conceito original e pela implementação para o Kettle vai para:
 Roland Bouman
-blog: http://rpbouman.blogspot.com/
-email: roland.bouman@gmail.com
-twitter: @rolandbouman
+Blog: http://rpbouman.blogspot.com/
+Email: roland.bouman@gmail.com
+Twitter: @rolandbouman
